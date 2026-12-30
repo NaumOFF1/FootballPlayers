@@ -1,0 +1,3 @@
+[submodule "football-datasets"]
+	path = football-datasets
+	url = https://github.com/salimt/football-datasets.git
